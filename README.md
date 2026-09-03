@@ -20,7 +20,7 @@ Wrap:int        = 256
 *Wrap should be a value of the form 2^x. It generates a permutation table of Wrap * 2 elements.*
 
 ### Sample
-You can sample with the provided `NoiseND` functions, but this disregards octaves, frequency, and scale. You really want to take advantage of fractal-brownian-motion as it prevents noticeable tiling and banding. Not to mention, the standalone noise functions are `<decides>` so they might be a PITA for your use case.
+You can sample with the provided `NoiseND` functions, but this disregards octaves, frequency, and scale. You really want to take advantage of fractal-brownian-motion as it prevents noticeable tiling and banding. Additionally the standalone noise functions are `<decides>`.
 ```
 SampledValue2D := FractalBrownianMotion2D(X, Y) # Where X and Y are some float values
 SampledValue3D := FractalBrownianMotion3D(X, Y, Z) # ...and so is Z
